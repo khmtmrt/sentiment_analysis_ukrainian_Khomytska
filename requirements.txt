@@ -1,0 +1,13 @@
+datasets
+spacy
+gensim
+scikit-learn
+pandas
+fastapi
+uvicorn
+pydantic
+joblib
+tqdm
+streamlit
+plotly
+requests
